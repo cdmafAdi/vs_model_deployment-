@@ -1,0 +1,19 @@
+# Core Deep Learning Frameworks
+tensorflow==2.16.1
+keras==3.3.3
+
+# Audio Processing
+librosa==0.10.1
+soundfile
+audioread
+
+# Data Science & Visualization
+numpy<2.0.0
+matplotlib
+tqdm
+
+# Experiment Tracking (Optional but recommended for your report)
+wandb
+
+# Web Interface (For your Final Year Demo)
+streamlit
